@@ -1,0 +1,32 @@
+<svg width="800" height="300" viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+    <!-- Icon Part (Calendar) -->
+    <rect x="50" y="75" width="150" height="150" rx="25" fill="#1ABC9C"/>
+    <rect x="50" y="75" width="150" height="40" rx="25" fill="#16a085"/>
+    
+    <!-- Calendar Rings -->
+    <circle cx="85" cy="95" r="7" fill="white"/>
+    <circle cx="125" cy="95" r="7" fill="white"/>
+    <circle cx="165" cy="95" r="7" fill="white"/>
+    
+    <!-- Calendar Grid -->
+    <rect x="65" y="130" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="95" y="130" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="125" y="130" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="155" y="130" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    
+    <rect x="65" y="155" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="95" y="155" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="125" y="155" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="155" y="155" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    
+    <rect x="65" y="180" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="95" y="180" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    <rect x="125" y="180" width="25" height="20" rx="4" fill="#E0E0E0"/>
+    <rect x="155" y="180" width="25" height="20" rx="4" fill="white" opacity="0.9"/>
+    
+    <!-- Text "Uvent" -->
+    <text x="250" y="180" font-family="Poppins, Arial, sans-serif" font-size="120" font-weight="700" fill="#1ABC9C">Uvent</text>
+    
+    <!-- Tagline -->
+    <text x="250" y="215" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" fill="#666">Event Management Platform</text>
+</svg>

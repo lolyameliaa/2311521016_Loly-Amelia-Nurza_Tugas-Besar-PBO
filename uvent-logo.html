@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UventApp Logo - Modern Event Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-family: 'Poppins', sans-serif;
+            color: #1ABC9C;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        .logo-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            max-width: 1400px;
+            width: 100%;
+            margin-bottom: 40px;
+        }
+
+        .logo-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s ease;
+        }
+
+        .logo-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .logo-card h3 {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 1.3rem;
+        }
+
+        .logo-wrapper {
+            margin-bottom: 30px;
+        }
+
+        .download-btn {
+            background: #1ABC9C;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .download-btn:hover {
+            background: #16a085;
+            transform: scale(1.05);
+        }
+
+        .info-section {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+
+        .info-section h2 {
+            font-family: 'Poppins', sans-serif;
+            color: #1ABC9C;
+            margin-bottom: 20px;
+        }
+
+        .info-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .info-section li {
+            padding: 10px 0;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .info-section li:before {
+            content: "✓ ";
+            color: #1ABC9C;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* Logo Styles */
+        .logo-transparent {
+            background: repeating-conic-gradient(#f0f0f0 0% 25%, transparent 0% 50%) 50% / 20px 20px;
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        .logo-colored {
+            background: linear-gradient(135deg, #1ABC9C 0%, #16a085 100%);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        .logo-white-bg {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            border: 2px solid #E0E0E0;
+        }
+
+        /* Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .logo-card:hover svg {
+            animation: float 2s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎓 UventApp Logo</h1>
+        <p>Aplikasi Manajemen Event Mahasiswa Universitas Andalas</p>
+    </div>
+
+    <div class="logo-container">
+        <!-- Logo 1: Icon with Calendar + Network -->
+        <div class="logo-card">
+            <h3>Logo 1: Calendar Network</h3>
+            <div class="logo-wrapper logo-transparent">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo1-transparent">
+                    <!-- Calendar Base -->
+                    <rect x="50" y="60" width="100" height="100" rx="15" fill="#1ABC9C"/>
+                    <rect x="50" y="60" width="100" height="25" rx="15" fill="#16a085"/>
+                    
+                    <!-- Calendar Rings -->
+                    <circle cx="70" cy="72.5" r="4" fill="white"/>
+                    <circle cx="100" cy="72.5" r="4" fill="white"/>
+                    <circle cx="130" cy="72.5" r="4" fill="white"/>
+                    
+                    <!-- Calendar Grid -->
+                    <rect x="60" y="95" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="80" y="95" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="100" y="95" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="120" y="95" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    
+                    <rect x="60" y="112" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="80" y="112" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="100" y="112" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="120" y="112" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    
+                    <rect x="60" y="129" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="80" y="129" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    <rect x="100" y="129" width="15" height="12" rx="3" fill="#E0E0E0"/>
+                    <rect x="120" y="129" width="15" height="12" rx="3" fill="white" opacity="0.9"/>
+                    
+                    <!-- Network Nodes -->
+                    <circle cx="40" cy="50" r="8" fill="#E0E0E0"/>
+                    <circle cx="160" cy="50" r="8" fill="#E0E0E0"/>
+                    <circle cx="40" cy="170" r="8" fill="#E0E0E0"/>
+                    <circle cx="160" cy="170" r="8" fill="#E0E0E0"/>
+                    
+                    <!-- Connection Lines -->
+                    <line x1="40" y1="50" x2="60" y2="70" stroke="#E0E0E0" stroke-width="3" opacity="0.6"/>
+                    <line x1="160" y1="50" x2="140" y2="70" stroke="#E0E0E0" stroke-width="3" opacity="0.6"/>
+                    <line x1="40" y1="170" x2="60" y2="150" stroke="#E0E0E0" stroke-width="3" opacity="0.6"/>
+                    <line x1="160" y1="170" x2="140" y2="150" stroke="#E0E0E0" stroke-width="3" opacity="0.6"/>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo1-transparent', 'uvent-logo1-transparent.svg')">Download PNG</button>
+        </div>
+
+        <!-- Logo 1 with Green Background -->
+        <div class="logo-card">
+            <h3>Logo 1: Green Background</h3>
+            <div class="logo-wrapper logo-colored">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo1-colored">
+                    <!-- Calendar Base -->
+                    <rect x="50" y="60" width="100" height="100" rx="15" fill="white"/>
+                    <rect x="50" y="60" width="100" height="25" rx="15" fill="#E0E0E0"/>
+                    
+                    <!-- Calendar Rings -->
+                    <circle cx="70" cy="72.5" r="4" fill="#1ABC9C"/>
+                    <circle cx="100" cy="72.5" r="4" fill="#1ABC9C"/>
+                    <circle cx="130" cy="72.5" r="4" fill="#1ABC9C"/>
+                    
+                    <!-- Calendar Grid -->
+                    <rect x="60" y="95" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="80" y="95" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="100" y="95" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="120" y="95" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    
+                    <rect x="60" y="112" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="80" y="112" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="100" y="112" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="120" y="112" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    
+                    <rect x="60" y="129" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="80" y="129" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    <rect x="100" y="129" width="15" height="12" rx="3" fill="#16a085"/>
+                    <rect x="120" y="129" width="15" height="12" rx="3" fill="#1ABC9C" opacity="0.8"/>
+                    
+                    <!-- Network Nodes -->
+                    <circle cx="40" cy="50" r="8" fill="white" opacity="0.9"/>
+                    <circle cx="160" cy="50" r="8" fill="white" opacity="0.9"/>
+                    <circle cx="40" cy="170" r="8" fill="white" opacity="0.9"/>
+                    <circle cx="160" cy="170" r="8" fill="white" opacity="0.9"/>
+                    
+                    <!-- Connection Lines -->
+                    <line x1="40" y1="50" x2="60" y2="70" stroke="white" stroke-width="3" opacity="0.7"/>
+                    <line x1="160" y1="50" x2="140" y2="70" stroke="white" stroke-width="3" opacity="0.7"/>
+                    <line x1="40" y1="170" x2="60" y2="150" stroke="white" stroke-width="3" opacity="0.7"/>
+                    <line x1="160" y1="170" x2="140" y2="150" stroke="white" stroke-width="3" opacity="0.7"/>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo1-colored', 'uvent-logo1-colored.svg')">Download PNG</button>
+        </div>
+
+        <!-- Logo 2: Microphone + Event Symbol -->
+        <div class="logo-card">
+            <h3>Logo 2: Event Microphone</h3>
+            <div class="logo-wrapper logo-transparent">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo2-transparent">
+                    <!-- Rounded Square Background -->
+                    <rect x="40" y="40" width="120" height="120" rx="25" fill="#1ABC9C"/>
+                    
+                    <!-- Microphone Body -->
+                    <ellipse cx="100" cy="85" rx="15" ry="22" fill="white"/>
+                    
+                    <!-- Microphone Grid Lines -->
+                    <line x1="85" y1="75" x2="115" y2="75" stroke="#1ABC9C" stroke-width="2"/>
+                    <line x1="85" y1="85" x2="115" y2="85" stroke="#1ABC9C" stroke-width="2"/>
+                    <line x1="85" y1="95" x2="115" y2="95" stroke="#1ABC9C" stroke-width="2"/>
+                    
+                    <!-- Microphone Stand -->
+                    <path d="M 100 107 Q 100 120, 100 125" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <path d="M 100 125 Q 90 125, 85 130 L 115 130 Q 110 125, 100 125" fill="white"/>
+                    
+                    <!-- Sound Waves -->
+                    <path d="M 120 75 Q 130 75, 135 80" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 120 85 Q 135 85, 142 90" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 120 95 Q 130 95, 135 100" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    
+                    <path d="M 80 75 Q 70 75, 65 80" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 80 85 Q 65 85, 58 90" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 80 95 Q 70 95, 65 100" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    
+                    <!-- Event Dots (collaboration) -->
+                    <circle cx="70" cy="140" r="6" fill="white"/>
+                    <circle cx="100" cy="145" r="6" fill="white"/>
+                    <circle cx="130" cy="140" r="6" fill="white"/>
+                    
+                    <!-- Connection Lines between dots -->
+                    <line x1="70" y1="140" x2="100" y2="145" stroke="white" stroke-width="2" opacity="0.7"/>
+                    <line x1="100" y1="145" x2="130" y2="140" stroke="white" stroke-width="2" opacity="0.7"/>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo2-transparent', 'uvent-logo2-transparent.svg')">Download PNG</button>
+        </div>
+
+        <!-- Logo 2 with Green Background -->
+        <div class="logo-card">
+            <h3>Logo 2: Green Background</h3>
+            <div class="logo-wrapper logo-colored">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo2-colored">
+                    <!-- Rounded Square Background -->
+                    <rect x="40" y="40" width="120" height="120" rx="25" fill="white"/>
+                    
+                    <!-- Microphone Body -->
+                    <ellipse cx="100" cy="85" rx="15" ry="22" fill="#1ABC9C"/>
+                    
+                    <!-- Microphone Grid Lines -->
+                    <line x1="85" y1="75" x2="115" y2="75" stroke="white" stroke-width="2"/>
+                    <line x1="85" y1="85" x2="115" y2="85" stroke="white" stroke-width="2"/>
+                    <line x1="85" y1="95" x2="115" y2="95" stroke="white" stroke-width="2"/>
+                    
+                    <!-- Microphone Stand -->
+                    <path d="M 100 107 Q 100 120, 100 125" stroke="#1ABC9C" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <path d="M 100 125 Q 90 125, 85 130 L 115 130 Q 110 125, 100 125" fill="#1ABC9C"/>
+                    
+                    <!-- Sound Waves -->
+                    <path d="M 120 75 Q 130 75, 135 80" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 120 85 Q 135 85, 142 90" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 120 95 Q 130 95, 135 100" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    
+                    <path d="M 80 75 Q 70 75, 65 80" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 80 85 Q 65 85, 58 90" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M 80 95 Q 70 95, 65 100" stroke="#E0E0E0" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    
+                    <!-- Event Dots (collaboration) -->
+                    <circle cx="70" cy="140" r="6" fill="#1ABC9C"/>
+                    <circle cx="100" cy="145" r="6" fill="#1ABC9C"/>
+                    <circle cx="130" cy="140" r="6" fill="#1ABC9C"/>
+                    
+                    <!-- Connection Lines between dots -->
+                    <line x1="70" y1="140" x2="100" y2="145" stroke="#1ABC9C" stroke-width="2" opacity="0.7"/>
+                    <line x1="100" y1="145" x2="130" y2="140" stroke="#1ABC9C" stroke-width="2" opacity="0.7"/>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo2-colored', 'uvent-logo2-colored.svg')">Download PNG</button>
+        </div>
+
+        <!-- Logo 3: Network Hub with "U" -->
+        <div class="logo-card">
+            <h3>Logo 3: Network Hub</h3>
+            <div class="logo-wrapper logo-transparent">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo3-transparent">
+                    <!-- Background Circle -->
+                    <circle cx="100" cy="100" r="60" fill="#1ABC9C"/>
+                    
+                    <!-- Central "U" Letter -->
+                    <path d="M 75 75 L 75 100 Q 75 115, 87.5 115 Q 100 115, 100 115 Q 112.5 115, 112.5 100 L 112.5 75" 
+                          stroke="white" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    
+                    <!-- Network Nodes Around -->
+                    <circle cx="100" cy="40" r="10" fill="#E0E0E0"/>
+                    <circle cx="145" cy="70" r="10" fill="#E0E0E0"/>
+                    <circle cx="145" cy="130" r="10" fill="#E0E0E0"/>
+                    <circle cx="100" cy="160" r="10" fill="#E0E0E0"/>
+                    <circle cx="55" cy="130" r="10" fill="#E0E0E0"/>
+                    <circle cx="55" cy="70" r="10" fill="#E0E0E0"/>
+                    
+                    <!-- Connection Lines -->
+                    <line x1="100" y1="40" x2="100" y2="60" stroke="#E0E0E0" stroke-width="3"/>
+                    <line x1="145" y1="70" x2="125" y2="85" stroke="#E0E0E0" stroke-width="3"/>
+                    <line x1="145" y1="130" x2="125" y2="115" stroke="#E0E0E0" stroke-width="3"/>
+                    <line x1="100" y1="160" x2="100" y2="140" stroke="#E0E0E0" stroke-width="3"/>
+                    <line x1="55" y1="130" x2="75" y2="115" stroke="#E0E0E0" stroke-width="3"/>
+                    <line x1="55" y1="70" x2="75" y2="85" stroke="#E0E0E0" stroke-width="3"/>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo3-transparent', 'uvent-logo3-transparent.svg')">Download PNG</button>
+        </div>
+
+        <!-- Logo 3 with Green Background -->
+        <div class="logo-card">
+            <h3>Logo 3: Green Background</h3>
+            <div class="logo-wrapper logo-colored">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo3-colored">
+                    <!-- Background Circle -->
+                    <circle cx="100" cy="100" r="60" fill="white"/>
+                    
+                    <!-- Central "U" Letter -->
+                    <path d="M 75 75 L 75 100 Q 75 115, 87.5 115 Q 100 115, 100 115 Q 112.5 115, 112.5 100 L 112.5 75" 
+                          stroke="#1ABC9C" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    
+                    <!-- Network Nodes Around -->
+                    <circle cx="100" cy="40" r="10" fill="white" stroke="#1ABC9C" stroke-width="2"/>
+                    <circle cx="145" cy="70" r="10" fill="white" stroke="#1ABC9C" stroke-width="2"/>
+                    <circle cx="145" cy="130" r="10" fill="white" stroke="#1ABC9C" stroke-width="2"/>
+                    <circle cx="100" cy="160" r="10" fill="white" stroke="#1ABC9C" stroke-width="2"/>
+                    <circle cx="55" cy="130" r="10" fill="white" stroke="#1ABC9C" stroke-width="2"/>
+                    <circle cx="55" cy="70" r="10" fill="white" stroke="#1ABC9C" stroke-width="2"/>
+                    
+                    <!-- Connection Lines -->
+                    <line x1="100" y1="40" x2="100" y2="60" stroke="white" stroke-width="3" opacity="0.8"/>
+                    <line x1="145" y1="70" x2="125" y2="85" stroke="white" stroke-width="3" opacity="0.8"/>
+                    <line x1="145" y1="130" x2="125" y2="115" stroke="white" stroke-width="3" opacity="0.8"/>
+                    <line x1="100" y1="160" x2="100" y2="140" stroke="white" stroke-width="3" opacity="0.8"/>
+                    <line x1="55" y1="130" x2="75" y2="115" stroke="white" stroke-width="3" opacity="0.8"/>
+                    <line x1="55" y1="70" x2="75" y2="85" stroke="white" stroke-width="3" opacity="0.8"/>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo3-colored', 'uvent-logo3-colored.svg')">Download PNG</button>
+        </div>
+
+        <!-- Logo 4: App Icon with Text -->
+        <div class="logo-card">
+            <h3>Logo 4: Icon + Text (White BG)</h3>
+            <div class="logo-wrapper logo-white-bg">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo4-text">
+                    <!-- Icon Part -->
+                    <rect x="30" y="40" width="70" height="70" rx="15" fill="#1ABC9C"/>
+                    
+                    <!-- Calendar simplified -->
+                    <rect x="30" y="40" width="70" height="18" rx="15" fill="#16a085"/>
+                    <circle cx="45" cy="49" r="3" fill="white"/>
+                    <circle cx="65" cy="49" r="3" fill="white"/>
+                    <circle cx="85" cy="49" r="3" fill="white"/>
+                    
+                    <!-- Grid -->
+                    <rect x="38" y="65" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="52" y="65" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="66" y="65" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="80" y="65" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    
+                    <rect x="38" y="77" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="52" y="77" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="66" y="77" width="10" height="8" rx="2" fill="#E0E0E0"/>
+                    <rect x="80" y="77" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    
+                    <rect x="38" y="89" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="52" y="89" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="66" y="89" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    <rect x="80" y="89" width="10" height="8" rx="2" fill="white" opacity="0.9"/>
+                    
+                    <!-- Text "Uvent" -->
+                    <text x="30" y="145" font-family="Poppins, sans-serif" font-size="42" font-weight="700" fill="#1ABC9C">Uvent</text>
+                    
+                    <!-- Tagline -->
+                    <text x="30" y="165" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#666">Event Management</text>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo4-text', 'uvent-logo4-text.svg')">Download PNG</button>
+        </div>
+
+        <!-- Logo 5: Square App Icon (Android) -->
+        <div class="logo-card">
+            <h3>Logo 5: Android App Icon</h3>
+            <div class="logo-wrapper">
+                <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" id="logo5-app-icon">
+                    <!-- Background with gradient -->
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#1ABC9C;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#16a085;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    
+                    <rect width="200" height="200" rx="40" fill="url(#grad1)"/>
+                    
+                    <!-- Large Calendar Icon -->
+                    <rect x="50" y="55" width="100" height="100" rx="18" fill="white" opacity="0.95"/>
+                    <rect x="50" y="55" width="100" height="28" rx="18" fill="white"/>
+                    
+                    <!-- Calendar Rings -->
+                    <circle cx="72" cy="69" r="5" fill="#1ABC9C"/>
+                    <circle cx="100" cy="69" r="5" fill="#1ABC9C"/>
+                    <circle cx="128" cy="69" r="5" fill="#1ABC9C"/>
+                    
+                    <!-- Calendar Grid - Larger -->
+                    <rect x="62" y="95" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    <rect x="85" y="95" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    <rect x="108" y="95" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    
+                    <rect x="62" y="114" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    <rect x="85" y="114" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    <rect x="108" y="114" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    
+                    <rect x="62" y="133" width="18" height="14" rx="3" fill="#16a085"/>
+                    <rect x="85" y="133" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    <rect x="108" y="133" width="18" height="14" rx="3" fill="#1ABC9C" opacity="0.7"/>
+                    
+                    <!-- Small network indicators at corners -->
+                    <circle cx="35" cy="35" r="8" fill="white" opacity="0.8"/>
+                    <circle cx="165" cy="35" r="8" fill="white" opacity="0.8"/>
+                    <circle cx="35" cy="165" r="8" fill="white" opacity="0.8"/>
+                    <circle cx="165" cy="165" r="8" fill="white" opacity="0.8"/>
+                </svg>
+            </div>
+            <button class="download-btn" onclick="downloadSVG('logo5-app-icon', 'uvent-app-icon.svg')">Download PNG</button>
+        </div>
+    </div>
+
+    <div class="info-section">
+        <h2>📋 Spesifikasi Logo UventApp</h2>
+        <ul>
+            <li><strong>Warna Utama:</strong> Hijau (#1ABC9C) dengan aksen putih dan abu-abu muda (#E0E0E0)</li>
+            <li><strong>Gaya:</strong> Flat icon modern, minimalis, tanpa efek 3D berlebihan</li>
+            <li><strong>Konsep:</strong> Menggabungkan elemen kalender, mikrofon, dan jaringan kolaborasi</li>
+            <li><strong>Target:</strong> Aplikasi mobile Android untuk manajemen event mahasiswa</li>
+            <li><strong>Kesan:</strong> Profesional, inovatif, dinamis, dan ramah mahasiswa</li>
+            <li><strong>Format:</strong> SVG (scalable) dengan opsi background transparan dan berwarna</li>
+            <li><strong>Penggunaan:</strong> Seminar, workshop, talkshow, dan skill lab Universitas Andalas</li>
+        </ul>
+    </div>
+
+    <script>
+        function downloadSVG(elementId, filename) {
+            const svgElement = document.getElementById(elementId);
+            const svgData = new XMLSerializer().serializeToString(svgElement);
+            
+            // Create canvas
+            const canvas = document.createElement('canvas');
+            const ctx = canvas.getContext('2d');
+            
+            // Set canvas size (higher resolution for better quality)
+            canvas.width = 1024;
+            canvas.height = 1024;
+            
+            // Create image from SVG
+            const img = new Image();
+            const svgBlob = new Blob([svgData], { type: 'image/svg+xml;charset=utf-8' });
+            const url = URL.createObjectURL(svgBlob);
+            
+            img.onload = function() {
+                ctx.drawImage(img, 0, 0, 1024, 1024);
+                URL.revokeObjectURL(url);
+                
+                // Convert to PNG and download
+                canvas.toBlob(function(blob) {
+                    const link = document.createElement('a');
+                    link.download = filename.replace('.svg', '.png');
+                    link.href = URL.createObjectURL(blob);
+                    link.click();
+                    URL.revokeObjectURL(link.href);
+                });
+            };
+            
+            img.src = url;
+        }
+    </script>
+</body>
+</html>
